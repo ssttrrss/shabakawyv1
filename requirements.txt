@@ -1,0 +1,52 @@
+# Core GUI and Network Security
+PyQt5>=5.15.0
+PyQt5-tools>=5.15.0
+scapy>=2.4.0
+psutil>=5.8.0
+requests>=2.25.0
+selenium>=4.0.0
+
+# Data Processing and Visualization
+matplotlib>=3.5.0
+numpy>=1.21.0
+pandas>=1.3.0
+plotly>=5.0.0
+dash>=2.0.0
+
+# Web Framework and API
+flask>=2.0.0
+fastapi>=0.68.0
+uvicorn>=0.15.0
+
+# Database and ORM
+sqlalchemy>=1.4.0
+alembic>=1.7.0
+
+# Network and Security Tools
+beautifulsoup4>=4.9.0
+lxml>=4.6.0
+cryptography>=3.4.0
+paramiko>=2.7.0
+netifaces>=0.11.0
+
+# Additional Security Tools
+python-nmap>=0.7.1
+pyshark>=0.6.0
+python-whois>=0.8.0
+dnspython>=2.2.0
+
+# UI Enhancement
+qtawesome>=1.2.0
+qdarkstyle>=3.0.0
+pyqtgraph>=0.12.0
+
+# Performance and Monitoring
+psutil>=5.8.0
+memory-profiler>=0.60.0
+py-spy>=0.3.0
+
+# Testing and Development
+pytest>=6.2.0
+pytest-qt>=4.0.0
+black>=21.0.0
+flake8>=3.9.0
